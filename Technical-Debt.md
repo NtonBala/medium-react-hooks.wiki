@@ -1,5 +1,5 @@
 ## General
-1. To deploy CRA to [GitHub Pages](https://create-react-app.dev/docs/deployment/#github-pages) `package['homapage']` should be specified. This causes project is opened on `/:projectPage` path instead of `/`. Substitute quick fix in Routes:
+1. To deploy CRA to [GitHub Pages](https://create-react-app.dev/docs/deployment/#github-pages) `package['homapage']` should be specified. This causes project is opened on `/:projectPage` path instead of `/`. Add quick fix to Routes:
 ```
   {/* TODO: Remove when another decision for package['homepage'] is found */}
   {process.env.NODE_ENV === 'development' && (
@@ -8,3 +8,4 @@
     </Route>
   )}
 ```
+2. Remove `<div className="App">` wrapper from `src/index.js`.
