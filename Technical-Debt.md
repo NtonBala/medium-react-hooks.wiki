@@ -8,4 +8,5 @@
     </Route>
   )}
 ```
-2. Remove `<div className="App">` wrapper from `src/index.js`.
+2. Fix `package['homepage']` issue (paragraph 1).
+3. Remove `<div className="App">` wrapper from `src/index.js`.
