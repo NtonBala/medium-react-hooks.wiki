@@ -3,7 +3,7 @@
 ```
   {/* TODO: Remove when another decision for package['homepage'] is found */}
   {process.env.NODE_ENV === 'development' && (
-    <Route path="/medium-react-hooks">
+    <Route path={process.env.PUBLIC_URL}>
       <Redirect to="/" />
     </Route>
   )}
