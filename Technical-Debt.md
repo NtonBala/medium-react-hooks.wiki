@@ -12,4 +12,4 @@
 3. Remove `<div className="App">` wrapper from `src/index.js`.
 4. Add `404` page.
 5. Add Error Boundaries.
-6. Investigate possible git flows, choose one and set repo settings.
+6. Choose git flow and set repo settings.
