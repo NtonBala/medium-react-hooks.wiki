@@ -10,3 +10,5 @@
 ```
 2. Find appropriate fix for `package['homepage']` issue (paragraph 1).
 3. Remove `<div className="App">` wrapper from `src/index.js`.
+4. Add `404` page.
+5. Add Error Boundaries.
