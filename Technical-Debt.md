@@ -13,7 +13,7 @@
 4. Add `404` page.
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
-7. Refactor `Authentication` page: create single `onChange` handler (maybe `name` attr mapping?).
+7. Refactor `Authentication` page: create single `onChange` handler (maybe through `name` attr mapping?).
 8. Substitute HTML built in `email` validation (use regex?).
 9. Add custom `password` validation (write regex?).
 
