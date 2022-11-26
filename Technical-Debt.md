@@ -14,6 +14,5 @@
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
 7. Refactor `Authentication` page: use [react-hook-form](https://github.com/react-hook-form/react-hook-form).
-8. Add validation to `Authentication` form. `email` validation (use regex?), custom `password` validation (write regex?).
-9. Decompose form components (extract form atoms & molecules).
+8. Decompose form components (extract form atoms & molecules).
 
