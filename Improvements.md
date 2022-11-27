@@ -5,7 +5,7 @@
 1. <strike>Add [i18next](https://locize.com/blog/react-i18next/) internationalization.</strike>
 2. Add tooltip support for API calls via [react-toastify](https://github.com/fkhadra/react-toastify) & [Bootstrap 4](https://getbootstrap.com/docs/4.6/getting-started/introduction/).
 3. Implement [language switch](https://usersnap.com/blog/design-language-switch).
-1. Add language icon.
+  - Add language icon.
 2. Create `svg` icon wrapper.
 3. Add Language button.
 4. Add language switch logic.
