@@ -10,7 +10,7 @@
 ```
 2. Find appropriate fix for `package['homepage']` issue (paragraph 1).
 3. <strike>Remove verbose app wrapper from `src/index.js`.</strike>
-4. Add `404` page:
+4. Add `404` page as a last route in a `Switch`:
 ```
   <Route path="*">
     <NoMatch />
