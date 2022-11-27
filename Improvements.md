@@ -6,8 +6,7 @@
 2. Add tooltip support for API calls via [react-toastify](https://github.com/fkhadra/react-toastify) & [Bootstrap 4](https://getbootstrap.com/docs/4.6/getting-started/introduction/).
 3. Implement language switch.
 - <strike>Choose [language select visualization](https://usersnap.com/blog/design-language-switch)</strike>.
-- Create `svg` icon wrapper.
-- Add Language button.
+- Add Language button tooltip menu.
 - Add language switch logic.
 - Consider async icon downloading. 
 4. Add validation to `Authentication` form. `email` validation (use regex?), custom `password` validation (write regex?).
