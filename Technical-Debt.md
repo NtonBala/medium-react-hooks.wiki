@@ -10,7 +10,12 @@
 ```
 2. Find appropriate fix for `package['homepage']` issue (paragraph 1).
 3. <strike>Remove verbose app wrapper from `src/index.js`.</strike>
-4. Add `404` page.
+4. Add `404` page:
+```
+  <Route path="*">
+    <NoMatch />
+  </Route>
+```
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
 7. Refactor `Authentication` page: use [react-hook-form](https://github.com/react-hook-form/react-hook-form).
