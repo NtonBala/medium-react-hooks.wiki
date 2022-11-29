@@ -1,1 +1,1 @@
-1. Investigate [ducumentation](https://reactjs.org/docs/strict-mode.html).
+1. Investigate Strict Mode [ducumentation](https://reactjs.org/docs/strict-mode.html).
