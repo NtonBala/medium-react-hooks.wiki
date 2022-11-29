@@ -10,9 +10,10 @@
 ```
 2. Find appropriate fix for `package['homepage']` issue (paragraph 1).
 3. <strike>Remove verbose app wrapper from `src/index.js`.</strike>
-4. Add [`404`](https://v5.reactrouter.com/web/example/no-match) page.
+4. <strike>Add [`404`](https://v5.reactrouter.com/web/example/no-match) page.</strike>
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
 7. Refactor `Authentication` page: use [react-hook-form](https://github.com/react-hook-form/react-hook-form).
 8. Decompose form components (extract form atoms & molecules).
+9. Add ['404'](https://levelup.gitconnected.com/handle-404-pages-for-nested-routes-in-react-router-2b31572a5b2f) page for nested routes.
 
