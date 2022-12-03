@@ -8,5 +8,4 @@
 - <strike>Choose [language select visualization](https://usersnap.com/blog/design-language-switch)</strike>
 - Add Language button tooltip menu
 - Add language switch logic
-4. Add validation to `Authentication` form. `email` validation (use regex?), custom `password` validation (write regex?).
-5. Consider async icon downloading.
+4. Consider async icon downloading.
