@@ -13,6 +13,5 @@
 4. <strike>Add [`404`](https://v5.reactrouter.com/web/example/no-match) page.</strike>
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
-7. Refactor `Authentication` page: use [react-hook-form](https://github.com/react-hook-form/react-hook-form).
 8. Decompose form components (extract form atoms & molecules).
 
