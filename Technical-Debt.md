@@ -14,4 +14,5 @@
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
 8. Decompose form components (extract form atoms & molecules).
+9. Fix localization issue for `NoMatch` page.
 
