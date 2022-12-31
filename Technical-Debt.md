@@ -13,7 +13,7 @@
 4. <strike>Add [`404`](https://v5.reactrouter.com/web/example/no-match) page.</strike>
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
-8. Decompose form components (extract form atoms & molecules).
-9. Fix `NoMatch` page localization issue.
-10. On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.
-11. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
+7. Decompose form components (extract form atoms & molecules).
+8. Fix `NoMatch` page localization issue.
+9. On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.
+10. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
