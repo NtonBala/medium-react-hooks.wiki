@@ -16,4 +16,4 @@
 8. Decompose form components (extract form atoms & molecules).
 9. Fix `NoMatch` page localization issue.
 10. On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.
-11. In case of error set `currentUser.isLoading: false` on authentication and App mounting.
+11. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
