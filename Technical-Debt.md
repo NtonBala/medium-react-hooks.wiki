@@ -17,3 +17,4 @@
 8. Fix `NoMatch` page localization issue.
 9. On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.
 10. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
+11. Implement private routing (`/login`, `/register` pages are avilable in logged in state, as `/articles/:slug` & `/profiles` are available in logged out state).
