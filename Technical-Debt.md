@@ -19,6 +19,6 @@
 10. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
 11. Implement [private routing](https://devsday.ru/blog/details/62270) (`/login`, `/register` pages are avilable in logged in state, as `/articles/:slug` & `/profiles` are available in logged out state).
 12. Format article date according to [conduit](https://demo.productionready.io/) demo.
-13. Handle errors for `range` function.
+13. Add validations to `range` utility.
 14. Install tests.
-15. Write tests for `range` helper.
+15. Write tests for `range` utility.
