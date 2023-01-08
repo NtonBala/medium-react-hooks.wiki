@@ -22,3 +22,5 @@
 13. Add validations to `range` utility.
 14. Install tests.
 15. Write tests for `range` utility.
+16. Write tests for `getPaginator` utility.
+17. Add validations to `getPaginator` utility.
