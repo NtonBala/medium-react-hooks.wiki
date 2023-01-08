@@ -14,7 +14,7 @@
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
 7. Decompose form components (extract form atoms & molecules).
-8. Fix `NoMatch` page localization issue.
+8. <strike>Fix `NoMatch` page localization issue.</strike>
 9. On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.
 10. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
 11. Implement [private routing](https://devsday.ru/blog/details/62270) (`/login`, `/register` pages are avilable in logged in state, as `/articles/:slug` & `/profiles` are available in logged out state).
