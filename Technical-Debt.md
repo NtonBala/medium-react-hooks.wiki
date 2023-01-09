@@ -24,3 +24,5 @@
 15. Write tests for `range` utility.
 16. Write tests for `getPaginator` utility.
 17. Add validations to `getPaginator` utility.
+18. Refactor `Loading` to support local/global loader.
+19. Update reusable components to support Reusable Components demands.
