@@ -27,4 +27,4 @@
 18. Refactor `Loading` to support local/global loader.
 19. Update reusable components to support Reusable Components demands.
 20. Fix `Loading...` css for feed in `GlobalFeed`.
-21. Fix `FeedToggler` Your Feed when `loggedIn:false`. 
+21. Fix `FeedToggler` Your Feed when not logged in.
