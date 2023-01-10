@@ -29,4 +29,4 @@
 20. Fix `Loading...` css for feed in `GlobalFeed`.
 21. Fix `FeedToggler`'s Your Feed when not logged in.
 22. Extract `Banner` component from global and tag feed.
-23. Extract language librarie.
+23. Extract language libraries.
