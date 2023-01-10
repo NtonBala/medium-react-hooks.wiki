@@ -28,3 +28,4 @@
 19. Update reusable components to support Reusable Components demands.
 20. Fix `Loading...` css for feed in `GlobalFeed`.
 21. Fix `FeedToggler`'s Your Feed when not logged in.
+22. Extract `Banner` component from global and tag feed.
