@@ -30,3 +30,5 @@
 21. Extract `Banner` component from `GlobalFeed` into `GlobalFeed/Banner`, show it only for not logged in users.
 22. Extract language libraries.
 23. Wrap `Loading` & `ErrorMessage` with `articles-preview` class.
+24. Remove in `Routes.js` all `exact` except `main`.
+25. Add redirect to `YourFeed` for logged in users in `GlobalFeed`.
