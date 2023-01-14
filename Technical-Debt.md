@@ -25,9 +25,8 @@
 16. Add validations to `getPaginator` utility.
 17. Refactor `Loading` to support local & global loader.
 18. Update reusable components to support Reusable Components demands.
-19. Fix `Loading...` css for feed in `GlobalFeed`.
+19. Fix `Loading...` and error css for feed in `GlobalFeed` and `TagFeed` (there's `article-preview` class).
 20. Fix `FeedToggler`'s Your Feed when not logged in.
 21. Extract `Banner` component from `GlobalFeed` into `GlobalFeed/Banner`, show it only for not logged in users.
 22. Extract language libraries.
-23. Wrap `Loading` & `ErrorMessage` with `articles-preview` class.
-24. Remove in `Routes.js` all `exact` except `main`.
+23. <strike>Remove in `Routes.js` all `exact` except `main`.</strike>
