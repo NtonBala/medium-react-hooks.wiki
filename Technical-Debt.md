@@ -27,6 +27,6 @@
 18. Update reusable components to support Reusable Components demands.
 19. Fix `Loading...` and error css for feed in `GlobalFeed` and `TagFeed` (there's `article-preview` class).
 20. Fix `FeedToggler`'s Your Feed when not logged in.
-21. Extract `Banner` component from `GlobalFeed` into `GlobalFeed/Banner`, show it only for not logged in users.
+21. <strike>Extract `Banner` component from `GlobalFeed` into `GlobalFeed/Banner`, show it only for not logged in users.</strike>
 22. Extract language libraries.
 23. <strike>Remove in `Routes.js` all `exact` except `main`.</strike>
