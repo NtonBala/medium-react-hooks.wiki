@@ -33,3 +33,5 @@
 24. Investigate app load when token is wrong (expired): 
 ![image](https://user-images.githubusercontent.com/22988178/212570477-c2e0bffa-8428-414e-b91c-af5da8df3007.png)
 Fix `user` call.
+25. Extract `useArticles` logic into reusable hook (3 time rule).
+26. Extract `useAthentication` login into separate hook in order to devide auth logic from auto view.
