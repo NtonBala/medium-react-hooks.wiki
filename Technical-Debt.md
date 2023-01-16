@@ -35,3 +35,4 @@
 Fix `user` call.
 25. Extract `useArticles` logic into reusable hook (3 times rule).
 26. Extract `useAthentication` logic into separate hook in order to devide auth logic from auth view.
+27. Extract `Authentication` heading.
