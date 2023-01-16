@@ -14,7 +14,7 @@
 5. Add Error Boundaries.
 6. Choose git flow and set repo settings.
 7. <strike>Fix `NoMatch` page localization issue.</strike>
-8. On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.
+8. <strike>On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.<strike/>
 9. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
 10. Implement [private routing](https://devsday.ru/blog/details/62270): `Authentication` page is avilable in logged in state, as `/articles/:slug`, `/profiles`, `YourFeed` are available in logged out state.
 11. Format article date according to [conduit](https://demo.productionready.io/) demo.
