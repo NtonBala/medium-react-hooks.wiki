@@ -24,7 +24,7 @@
 15. Write tests for `getPaginator` utility.
 16. Add validations to `getPaginator` utility.
 17. Refactor `Loading` to support local & global loader.
-18. Update reusable components to support Reusable Components demands.
+18. Update reusable atoms & molecules to support Reusable Components demands.
 19. Fix `Loading...` and error css for feed in `GlobalFeed` and `TagFeed` (there's `article-preview` class).
 20. <strike>Fix `FeedToggler`'s Your Feed when not logged in.</strike>
 21. <strike>Extract `Banner` component from `GlobalFeed` into `GlobalFeed/Banner`, show it only for not logged in users.</strike>
