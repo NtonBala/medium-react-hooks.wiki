@@ -28,7 +28,7 @@
 19. Fix `Loading...` and error css for feed in `GlobalFeed` and `TagFeed` (there's `article-preview` class).
 20. Fix `FeedToggler`'s Your Feed when not logged in.
 21. <strike>Extract `Banner` component from `GlobalFeed` into `GlobalFeed/Banner`, show it only for not logged in users.</strike>
-22. Extract language libraries.
+22. <strike>Extract language libraries.</strike>
 23. <strike>Remove in `Routes.js` all `exact` except `main`.</strike>
 24. Investigate app load when token is wrong (expired): 
 ![image](https://user-images.githubusercontent.com/22988178/212570477-c2e0bffa-8428-414e-b91c-af5da8df3007.png)
