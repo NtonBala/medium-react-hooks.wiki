@@ -34,6 +34,6 @@
 ![image](https://user-images.githubusercontent.com/22988178/212570477-c2e0bffa-8428-414e-b91c-af5da8df3007.png)
 Fix `user` call.
 25. <strike>Extract `Authentication` heading.</strike>
-26. Extract `ArticlePreview` component.
+26. <strike>Extract `ArticlePreview` component.</strike>
 27. Implement toasts.
 28. Extract `AuthenticationForm` component.
