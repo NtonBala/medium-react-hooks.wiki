@@ -35,3 +35,4 @@
 Fix `user` call.
 25. <strike>Extract `Authentication` heading.</strike>
 26. Extract `ArticlePreview` component.
+27. Implement toasts.
