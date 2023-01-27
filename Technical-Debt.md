@@ -37,3 +37,4 @@ Fix `user` call.
 26. <strike>Extract `ArticlePreview` component.</strike>
 27. Implement toasts.
 28. Extract `AuthenticationForm` component.
+29. Extract article's banner.
