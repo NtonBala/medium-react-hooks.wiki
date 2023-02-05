@@ -16,7 +16,7 @@
 7. <strike>Fix `NoMatch` page localization issue.</strike>
 8. <strike>On `Authentication` page substitute `isSuccessfulSubmit` with `isLoggedIn` from `CurrentUserContext`.<strike/>
 9. In case of request error set `currentUser.isLoading: false` on authentication and App mounting.
-10. Implement [private routing](https://devsday.ru/blog/details/62270): `Authentication` page is avilable in logged in state, as `YourFeed` are available in logged out state.
+10. <strike>Implement [private routing](https://devsday.ru/blog/details/62270): `Authentication` page is avilable in logged in state, as `YourFeed` are available in logged out state.</strike>
 11. Format article date according to [conduit](https://demo.productionready.io/) demo.
 12. Add validations to `range` utility.
 13. Install tests.
