@@ -39,3 +39,4 @@ Fix `user` call.
 28. Extract `AuthenticationForm` component.
 29. <strike>Extract article's banner.</strike>
 30. Fix editting not own article (should be fixed by adding proper UI to `Article` page).
+31. Extract feed fetching logic into custom hook.
