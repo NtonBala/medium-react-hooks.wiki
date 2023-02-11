@@ -1,5 +1,5 @@
 ## Course
-Proceed with [lesson 35](https://monsterlessons.com/project/lessons/udalenie-stati).
+Proceed with [lesson 36](https://monsterlessons.com/project/lessons/stranica-nastroek).
 
 ## Additional Materials
 1. Investigate **Strict Mode** [ducumentation](https://reactjs.org/docs/strict-mode.html).
