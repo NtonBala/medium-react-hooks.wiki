@@ -40,4 +40,4 @@ Fix `user` call.
 29. <strike>Extract article's banner.</strike>
 30. Fix editting not own article (should be fixed by adding proper UI to `Article` page).
 31. Extract feed fetching logic into custom hook.
-32. Fix loading & error state CSS on `TagFeed`, `YourFeed` pages.
+32. <strike>Fix loading & error state CSS on `TagFeed`, `YourFeed` pages.</strike>
