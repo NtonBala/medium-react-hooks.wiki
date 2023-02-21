@@ -41,3 +41,4 @@ Fix `user` call.
 30. Fix editting not own article (should be fixed by adding proper UI to `Article` page).
 31. Extract feed fetching logic into custom hook.
 32. <strike>Fix loading & error state CSS on `TagFeed`, `YourFeed` pages.</strike>
+33. Fix when click logout user is redirected but local storage is not cleared.
