@@ -1,5 +1,5 @@
 ## Course
-Proceed with [lesson 37](https://monsterlessons.com/project/lessons/dobavlyaem-v-izbrannoe).
+Proceed with [lesson 38](https://monsterlessons.com/project/lessons/realizuem-stranicu-polzovatelya).
 
 ## Additional Materials
 1. Investigate **Strict Mode** [ducumentation](https://reactjs.org/docs/strict-mode.html).
