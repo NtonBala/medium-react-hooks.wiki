@@ -38,7 +38,7 @@ Fix `user` call.
 27. Implement toasts.
 28. Extract `AuthenticationForm` component.
 29. <strike>Extract article's banner.</strike>
-30. Fix editting not own article (should be fixed by adding proper UI to `Article` page).
+30. <strike>Fix editting not own article (should be fixed by adding proper UI to `Article` page).</strike>
 31. Extract feed fetching logic into custom hook.
 32. <strike>Fix loading & error state CSS on `TagFeed`, `YourFeed` pages.</strike>
 33. Fix when click logout user is redirected but local storage is not cleared.
