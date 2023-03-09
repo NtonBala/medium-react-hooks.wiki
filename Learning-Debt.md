@@ -1,7 +1,5 @@
 ## Course
-Proceed with [lesson 38](https://monsterlessons.com/project/lessons/realizuem-stranicu-polzovatelya):
-1. Commit: Refactor subroutes
-2. Commit: Implement UserProfile page
+Proceed with [lesson 39](https://monsterlessons.com/project/lessons/realizuem-stati-polzovatelya).
 
 ## Additional Materials
 1. Investigate **Strict Mode** [ducumentation](https://reactjs.org/docs/strict-mode.html).
