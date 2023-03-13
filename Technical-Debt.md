@@ -42,6 +42,6 @@ Fix `user` call.
 31. Extract feed fetching logic into custom hook.
 32. <strike>Fix loading & error state CSS on `TagFeed`, `YourFeed` pages.</strike>
 33. Fix when click logout user is redirected but local storage is not cleared.
-34. Fix `TagFeed` banner when logged in: extract `/tags/:slug` and `/` banner to `Components` and add logged in check to `TagFeed`.
+34. <strike>Fix `TagFeed` banner when logged in: extract `/tags/:slug` and `/` banner to `Components` and add logged in check to `TagFeed`.</strike>
 35. Extract `UserInfo` and `ArticlesToggle` from `UserProfile` page.
 36. Fix empty tag in tags components.
